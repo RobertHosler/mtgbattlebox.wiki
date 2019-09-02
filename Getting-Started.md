@@ -30,3 +30,4 @@
 
 * In the menu... Debug > Start Debugging (F5)
 
+VSCode will launch the server and attach the debugger to the code within the server folder using source maps.
