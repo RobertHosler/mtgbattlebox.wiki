@@ -24,7 +24,7 @@
 
 * npm install -g grunt-cli
 
-**If on windows, ensure npm from AppData/Roaming folder is on the PATH variable you will see grunt.cmd in there.**
+If on windows, ensure npm from AppData/Roaming folder is on the PATH variable you will see grunt.cmd in there.
 
 **debug server in vscode using the Debug via NPM launch configuration**
 
