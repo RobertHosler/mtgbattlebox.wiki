@@ -12,6 +12,8 @@
 
 * npm run-script compile
 
+Compile will continue to watch for any changes to the files in the server folder and update them accordingly in their corresponding .compile versions.
+
 **Run server using**
 
 * npm start
